@@ -1,0 +1,28 @@
+export const CONDITIONS_LIST = [
+  // Cardio
+  "Hypertension", "Hyperlipidemia", "Coronary Artery Disease", "CHF (HFrEF)", "CHF (HFpEF)", 
+  "Atrial Fibrillation", "Aortic Stenosis", "Mitral Regurgitation", "DVT", "Pulmonary Embolism",
+  // Pulm
+  "COPD", "Asthma", "Pneumonia (CAP)", "Pneumonia (HAP)", "Pulmonary Hypertension", "OSA", "COVID-19",
+  // GI
+  "GERD", "Gastritis", "GI Bleed (Upper)", "GI Bleed (Lower)", "Cirrhosis", "Pancreatitis", "C. Difficile",
+  // Renal / GU
+  "AKI", "CKD", "ESRD (Dialysis)", "UTI", "Pyelonephritis", "BPH",
+  // Neuro / Psych
+  "Stroke (Ischemic)", "TIA", "Seizure Disorder", "Migraine", "Dementia", "Delirium", "Depression", "Anxiety",
+  // Heme / Infec
+  "Anemia", "Sepsis", "Cellulitis", "Osteomyelitis", "Abscess"
+].sort();
+
+export const MEDS_LIST = [
+  // CV
+  "Lisinopril 10mg", "Lisinopril 20mg", "Losartan 50mg", "Amlodipine 5mg", "Amlodipine 10mg",
+  "Metoprolol Tartrate 25mg", "Metoprolol Succinate 50mg", "Furosemide 20mg", "Furosemide 40mg IV",
+  "Atorvastatin 40mg", "Atorvastatin 80mg", "Aspirin 81mg", "Apixaban 5mg", "Heparin Drip",
+  // Endo
+  "Metformin 500mg", "Insulin Glargine", "Insulin Lispro", "Levothyroxine 50mcg",
+  // GI
+  "Omeprazole 40mg", "Pantoprazole 40mg", "Famotidine 20mg", "Ondansetron 4mg", "Senna",
+  // Pain/Abx
+  "Acetaminophen 650mg", "Ibuprofen 400mg", "Morphine 2mg IV", "Vancomycin", "Zosyn 3.375g", "Ceftriaxone 1g"
+].sort();
